@@ -3,3 +3,7 @@
   {{ . | markdownify }}
 </footer>
 {{- end -}}
+
+{{- with resources.Get site.Params.foregroundJS }}
+<script type="text/javascript" src="{{ .RelPermalink }}" async></script>
+{{- end -}}
