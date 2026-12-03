@@ -1,7 +1,10 @@
 {{ with site.Params.giscus }}
 <script>
   function getTheme() {
-    return document.body.classList.contains("dark")
+    const theme = document.documentElement.dataset.theme;
+    const isDark = theme === "dark" ||
+      (theme === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    return isDark
       ? "dark_protanopia"
       : "light_protanopia";
   }
