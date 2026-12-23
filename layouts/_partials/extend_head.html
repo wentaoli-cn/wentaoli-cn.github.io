@@ -1,0 +1,5 @@
+{{- with .Param "foregroundJS" }}
+  {{- with resources.Get . }}
+    <script src="{{ .RelPermalink }}" defer></script>
+  {{- end }}
+{{- end -}}
