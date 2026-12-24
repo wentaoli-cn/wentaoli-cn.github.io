@@ -1,0 +1,16 @@
+{{- $script := .Page.Resources.Get "christmas-tree.js" -}}
+{{- $style := .Page.Resources.Get "christmas-tree.css" -}}
+{{- if and $script $style -}}
+<link rel="stylesheet" href="{{ ($style | minify).RelPermalink }}">
+<div class="christmas-tree" lang="en">
+  <canvas hidden role="button" tabindex="0" aria-keyshortcuts="Enter Space ArrowLeft ArrowRight"></canvas>
+  <button type="button" hidden>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path/>
+    </svg>
+  </button>
+  <script src="{{ ($script | minify).RelPermalink }}" defer></script>
+</div>
+{{- else -}}
+  {{- errorf "The christmas-tree shortcode requires christmas-tree.js and christmas-tree.css (%s)" .Position -}}
+{{- end -}}
