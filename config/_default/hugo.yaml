@@ -23,7 +23,7 @@ params:
   hideFooter: true
   copyright: "© 2026 Copyright: iloatnew.com"
   comments: true
-  foregroundJS: "js/foreground.js"
+  showSakura: true
 
   assets:
     disableFingerprinting: true

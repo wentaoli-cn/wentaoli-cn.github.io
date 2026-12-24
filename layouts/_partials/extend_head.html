@@ -1,5 +1,9 @@
-{{- with .Param "foregroundJS" }}
-  {{- with resources.Get . }}
-    <script src="{{ .RelPermalink }}" defer></script>
+{{- if .Param "showSakura" }}
+  {{- $script := resources.Get "js/sakura.js" }}
+  {{- $petal := resources.Get "images/sakura.png" }}
+  {{- if and $script $petal }}
+    <script src="{{ ($script | minify).RelPermalink }}" data-petal-src="{{ $petal.RelPermalink }}" defer></script>
+  {{- else }}
+    {{- errorf "Sakura requires assets/js/sakura.js and assets/images/sakura.png" }}
   {{- end }}
 {{- end -}}
