@@ -1,6 +1,6 @@
 ---
-title: "Archive"
+title: "Archives"
 layout: "archives"
-url: "/archives/"
+outputs: [HTML]
 summary: archives
 ---

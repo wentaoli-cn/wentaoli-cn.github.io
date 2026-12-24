@@ -4,6 +4,9 @@ title: "iloatnew's space"
 theme: PaperMod
 enableEmoji: true
 
+taxonomies:
+  tag: tags
+
 minify:
   disableXML: true
   minifyOutput: true
