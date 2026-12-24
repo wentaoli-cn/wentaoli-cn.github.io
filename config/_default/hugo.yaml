@@ -21,7 +21,7 @@ params:
   dateFormat: "2006-01-02 Mon"
   hideSummary: true
   hideFooter: true
-  copyright: "© 2026 Copyright: iloatnew.com"
+  copyright: "Copyright: iloatnew.com"
   comments: true
   showSakura: true
 
@@ -38,7 +38,7 @@ params:
   homeInfoParams:
     title: "Hi there 👋"
     content: "Great to have you here! Pull up a chair and stay awhile ☕️"
-    avatar: "icon/avatar.png"
+    avatar: "icon/avatar.webp"
 
   socialIcons:
     - name: bilibili
