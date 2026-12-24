@@ -47,6 +47,19 @@ params:
     repoId: "R_kgDOObjAyg"
     categoryId: "DIC_kwDOObjAys4Cpik2"
 
+cascade:
+  - target:
+      kind: page
+      path: "/posts/**"
+    params:
+      showToc: true
+      tocOpen: true
+      useHugoToc: true
+      showReadingTime: true
+      showWordCount: true
+      showBreadCrumbs: true
+      showCodeCopyButtons: true
+
 menu:
   main:
     - identifier: archives

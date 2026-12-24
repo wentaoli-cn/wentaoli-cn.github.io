@@ -1,18 +1,7 @@
 ---
-date: "2026-05-27T21:57:00+08:00"
-draft: false
 title: "Proposal"
-showtoc: true
-tocopen: true
-hidemeta: false
-comments: true
-disableShare: true
+date: "2026-05-27T21:57:00+08:00"
 tags: [Lifestyle]
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowCodeCopyButtons: true
-ShowWordCount: true
-UseHugoToc: true
 ---
 
 Today is a truly special day for me because I proposed to her.
