@@ -47,7 +47,9 @@ params:
       url: "mailto:iloatnew@icloud.com"
 
   giscus:
+    repo: "wentaoli-cn/wentaoli-cn.github.io"
     repoId: "R_kgDOObjAyg"
+    category: "Announcements"
     categoryId: "DIC_kwDOObjAys4Cpik2"
 
 cascade:
